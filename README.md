@@ -483,12 +483,12 @@ Python, R, and SQL for Software Development, Data Analysis, Modeling, and Automa
 </table>
 
 
-<!-- 
+
 <!-- ![Cintia's GitHub stats](https://github-readme-stats.vercel.app/api?username=cintia-shinoda&theme=default&show_icons=true) -->
 <!-- ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=cintia-shinoda) -->
 <!-- ![](https://github-profile-trophy.vercel.app/?username=cintia-shinoda) -->
 <!-- ![](https://github-readme-activity-graph.vercel.app/graph?username=cintia-shinoda&theme=github-compact) -->
- -->
+
 
 
 
