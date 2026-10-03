@@ -1,16 +1,27 @@
 <h3 align="left">Courses:</h3>
 
+#### Degress & Postgraduate Studies
+
+| Course | School/Institution | Workload |
+|--------|--------------------|----------|
+| Software Development B.Tech | FIAP | 2000h |
+| Artificial Intelligence & Machine Learning Specialization | FIAP | 360h |
+| [Applied Mathematical Methods Specialization](https://github.com/cintia-shinoda/utfpr_emma) | UTFPR | 420h |
+| Information Technology B\.Sc\. (with emphasis in Data Analysis) | UNIVESP | 2600h |
+| Data Science B\.Sc\. | UNIVESP | 3500h |
+
+---
+
+<br><br>
+
 <!-- <details>
     <summary>Courses List</summary>
 </details> -->
 
+#### Continuing Education
 
 | Course | School/Institution | Workload |
 |--------|--------------------|----------|
-| *Software Development B.Tech* | *FIAP* | *2000h* |
-| *Artificial Intelligence & Machine Learning Specialization* | *FIAP* | *360h* |
-| [*Applied Mathematical Methods Specialization*](https://github.com/cintia-shinoda/utfpr_emma) | *UTFPR* | *420h* |
-| *Information Technology B\.Sc\. (with emphasis in Data Analysis)* | *UNIVESP* | *2600h* |
 | Making Sense of Data | Google |  |
 | Big Data and Social Physics | MIT |  |
 | Envisioning Big Data | FIAP | 20h |
@@ -25,11 +36,22 @@
 | [SAS Studio e SAS Visual Analytics](https://github.com/cintia-shinoda/sas/blob/main/03-SAS-Studio-SAS-Visual-Analytics/certificado-sas.pdf) | SAS | 12h |
 | Brazilian Financial Market | PUC | 19h |
 | A Engenharia das Missões Espaciais | INPE | 23h |
+| Estatística 1 | Prandiano | 72h |
+| Estatística 2 | Prandiano | 66h |
+| Estatística 3 | Prandiano | 66h |
+| Estatística 4 | Prandiano | 60h |
+| Estatística e Otimização para Ciência de Dados e Pesquisa Operacional | USP | 60h |
+| Agents for Everything | PUC | 30h |
+
+
+---
+
 
 
 <br><br><br>
 
 
+#### Workshops & Mini-Courses
 
 | Course | School/Institution | Workload |
 |--------|--------------------|----------|
@@ -61,4 +83,4 @@
 | [Introduction to Data Visualization with Seaborn](https://github.com/cintia-shinoda/python/tree/main/02-Datacamp-Python/05-Intro-Data-Viz-Seaborn/certificate.pdf) | DataCamp | 4h |
 | [Data Science e Machine Learning com Linguagem Julia](https://github.com/cintia-shinoda/formacao-eng-blockchain/blob/master/0-Modulos-Extras-Capacitacao-Profissional/09-DS-ML-com-Julia/certificate.pdf) | DSA | 8h |
 | Computação Quântica: Primeiros Passos para a Programação | NIC / CGI | 3h |
-
+| LaTeX | SBM |  |
