@@ -8,7 +8,7 @@
 | Artificial Intelligence & Machine Learning Specialization | FIAP | 360h |
 | [Applied Mathematical Methods Specialization](https://github.com/cintia-shinoda/utfpr_emma) | UTFPR | 420h |
 | Information Technology B\.Sc\. (with emphasis in Data Analysis) | UNIVESP | 2600h |
-| Data Science B\.Sc\. | UNIVESP | 3500h |
+| [Data Science B\.Sc\.](https://github.com/cintia-shinoda/univesp) | UNIVESP | 3500h |
 
 ---
 

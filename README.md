@@ -33,18 +33,20 @@
     <td valign="center" style="width:60%">
 <div align="center">
 
-  [![Selected Thesis](https://img.shields.io/badge/UNIVESP-Selected%20Thesis-success)](https://apps.univesp.br/tcc-pi/tcc/)
+  <!-- [![Selected Thesis](https://img.shields.io/badge/UNIVESP-Selected%20Thesis-success)](https://apps.univesp.br/tcc-pi/tcc/) -->
 
-  > Selected for UNIVESP's curated collection of outstanding undergraduate theses.
+  > Selected for UNIVESP's curated collection of outstanding theses.
+
+  > Presented live on TV Cultura / Univesp TV at the III UNIVESP Academic Congress (November 27, 2026).
 
 </div>
-  <p>Analysis of São Paulo's public transit network vulnerability and resilience using Graph Theory and Network Science on SPTrans GTFS data. 22K+ nodes, 29K+ edges. Identifying critical bottlenecks and proposing strategies for improving the system's robustness and efficiency.</p>
+  <p>Analysis of São Paulo's public transit network vulnerability and resilience using Graph Theory and Network Science on SPTrans GTFS data. 21K+ nodes, 29K+ edges. Identifying critical bottlenecks and proposing strategies for improving the system's robustness and efficiency.</p>
 
 `Python` `NetworkX` `Geopandas` `SciPy` `cKDTree` `pyarrow` `GTFS` `Graph Theory` `Network Science`
 
 <div align="center">
 
-[![Dataset](https://img.shields.io/badge/huggingface_Dataset-21.9k_rows,_38_downloads-yellow)](https://huggingface.co/datasets/cintia-shinoda/sp-transit-network-centrality) [![Model](https://img.shields.io/badge/huggingface_Model-Tabular_Classifier-blue)](https://huggingface.co/cintia-shinoda/sp-transit-node-classifier) [![Space](https://img.shields.io/badge/huggingface_Space-Interactive_App-green)](https://huggingface.co/spaces/cintia-shinoda/sp-transit-explorer)
+[![Dataset](https://img.shields.io/badge/huggingface_Dataset-21.9k_rows,_246_downloads-yellow)](https://huggingface.co/datasets/cintia-shinoda/sp-transit-network-centrality) [![Model](https://img.shields.io/badge/huggingface_Model-Tabular_Classifier-blue)](https://huggingface.co/cintia-shinoda/sp-transit-node-classifier) [![Space](https://img.shields.io/badge/huggingface_Space-Interactive_App-green)](https://huggingface.co/spaces/cintia-shinoda/sp-transit-explorer)
 
 </div>
 
@@ -142,7 +144,7 @@
 - Software Development, *B\.Tech*
 - Artificial Intelligence and Machine Learning, *Specialization*
 - [Applied Mathematical Methods, *Specialization*](https://github.com/cintia-shinoda/utfpr_emma)
-- Information Technology (with emphasis in Data Analysis), *B\.Sc\.*
+<!-- - Information Technology (with emphasis in Data Analysis), *B\.Sc\.* -->
 - [Data Science, *B\.Sc\.*](https://github.com/cintia-shinoda/univesp)
 
 
@@ -153,12 +155,14 @@
 
 |        | Workload | Progress |
 |-------------------|----------|----------|
-| [Robotics Specialization](https://github.com/cintia-shinoda/ufv_robotica) | 420h | ![70%](https://geps.dev/progress/70) |
-| Agent Engineer Nanodegree |  | ![64%](https://geps.dev/progress/64) |
+| [Robotics Specialization](https://github.com/cintia-shinoda/ufv_robotica) | 420h | ![80%](https://geps.dev/progress/80) |
+| Advanced Python Specialization | 360h | ![83%](https://geps.dev/progress/83) |
+| Applied Generative AI Specialization | 360h | ![17%](https://geps.dev/progress/17) |
 
-<!-- | Advanced Python Specialization | 360h | ![67%](https://geps.dev/progress/67) | -->
 
-<!-- | Inteligência Artificial Generativa Aplicada |  | ![0%](https://geps.dev/progress/0) | -->
+
+<!-- | Agent Engineer Nanodegree |  | ![64%](https://geps.dev/progress/64) | -->
+
 
 <!-- | Generative AI Engineer |  | ![0%](https://geps.dev/progress/0) | -->
 
