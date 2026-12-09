@@ -2,7 +2,12 @@
 
 <p align="center">Data Scientist · Database Developer · AI Engineer</p>
 
-<p>English · [Português](README.pt-br.md)</p>
+<div align="center">
+
+[ English ] · [[Português]](https://github.com/cintia-shinoda/cintia-shinoda/blob/main/README.pt-br.md)
+
+</div>
+
 
 <h2 align="left">Connect with me:</h2>
   <p align="center">
