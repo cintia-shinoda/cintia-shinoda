@@ -4,7 +4,7 @@
 
 <div align="center">
 
-[[ English ]](README.md) · [[ Português ]](README.pt-br.md)
+[[ English ]](README.md) · [ Português ]
 
 </div>
 
