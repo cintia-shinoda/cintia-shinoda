@@ -2,6 +2,12 @@
 
 <p align="center">Cientista de Dados · Desenvolvedora de Banco de Dados · Engenheira de IA</p>
 
+<div align="center">
+
+[[ English ]](README.md) · [[ Português ]](README.pt-br.md)
+
+</div>
+
 
 <h2 align="left">Conecte-se comigo:</h2>
   <p align="center">

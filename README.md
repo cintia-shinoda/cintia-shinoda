@@ -4,7 +4,7 @@
 
 <div align="center">
 
-[ English ] · [[Português]](https://github.com/cintia-shinoda/cintia-shinoda/blob/main/README.pt-br.md)
+[[ English ]](README.md) · [[ Português ]](README.pt-br.md)
 
 </div>
 
