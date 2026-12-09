@@ -2,6 +2,7 @@
 
 <p align="center">Data Scientist · Database Developer · AI Engineer</p>
 
+<p>English · [Português](README.pt-br.md)</p>
 
 <h2 align="left">Connect with me:</h2>
   <p align="center">
@@ -144,9 +145,8 @@
 - Software Development, *B\.Tech*
 - Artificial Intelligence and Machine Learning, *Specialization*
 - [Applied Mathematical Methods, *Specialization*](https://github.com/cintia-shinoda/utfpr_emma)
-<!-- - Information Technology (with emphasis in Data Analysis), *B\.Sc\.* -->
 - [Data Science, *B\.Sc\.*](https://github.com/cintia-shinoda/univesp)
-
+<!-- - Information Technology (with emphasis in Data Analysis), *B\.Sc\.* -->
 
 
 ## Ongoing:
