@@ -481,7 +481,7 @@ Python, R, and SQL for Software Development, Data Analysis, Modeling, and Automa
     <!-- Top Languages -->
     <td valign="center">
       <!-- <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cintia-shinoda&theme=default&show_icons=true&langs_count=10&hide=jupyter%20notebook,html,cmake,cython,powershell,shell,css" alt="Top Languages" /> -->
-      <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=cintia-shinoda&langs_count=5&hide=jupyter%20notebook,html,cmake,cython,powershell,shell,css,javascript" alt="Linguagens mais usadas" />
+      <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=cintia-shinoda&langs_count=5&hide=jupyter%20notebook,html,cmake,cython,powershell,css,javascript" alt="Most Used Languages" />
     </td>
     <!-- GitHub Contributions & Streak -->
     <td valign="center">
